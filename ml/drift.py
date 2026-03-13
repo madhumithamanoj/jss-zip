@@ -47,3 +47,10 @@ class DriftDetector:
             drift_severity += 0.5
             
         return drift_severity, kl_drift_val, ph_drift
+    def reset(self):
+        """Reset the detector state for a clean behavioral baseline."""
+        self.sum_val = 0.0
+        self.n_instances = 0
+        self.ph_sum = 0.0
+        self.baseline_dist = []
+        self.current_dist = []

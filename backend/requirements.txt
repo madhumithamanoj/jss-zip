@@ -1,6 +1,9 @@
 fastapi
-uvicorn
+uvicorn[standard]
 pydantic
+python-multipart
 torch
 numpy
 scipy
+scikit-learn
+pandas
